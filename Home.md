@@ -1,4 +1,4 @@
-Welcome to the SQL_PharmacyDB wiki!
+
 
 # Users and Role Descriptions
 
